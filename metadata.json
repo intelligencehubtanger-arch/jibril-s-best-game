@@ -1,0 +1,6 @@
+{
+  "name": "Naruto: Shinobi Chronicles 3D",
+  "description": "An immersive 3D RPG where you choose your favorite Naruto character, experience key story arcs from their unique POV, and fight in a fully interactive 3D tactical battle arena using custom Ninjutsu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
